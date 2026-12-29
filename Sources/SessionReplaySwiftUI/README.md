@@ -211,6 +211,7 @@ For your own UIKit view types, including those wrapped in a `UIViewRepresentable
 
 ## Known limitations
 
+- Sessions that RUM holds until an error are not recorded, even after the error.
 - Gradients replay as their first color, shadows are dropped, and rotated views replay upright.
 - One text style per `Text`, and custom fonts are not replayed.
 - Text drawn on materials, glass or a `Canvas` in a script other than Latin, Greek or Cyrillic, and emoji,

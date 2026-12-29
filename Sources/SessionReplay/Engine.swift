@@ -28,7 +28,7 @@ enum Sampling {
 
 let replayLog = OSLog(subsystem: "CxReplay", category: "CxReplay")
 
-let replaySdkVersion = "0.1.0-alpha.12"
+let replaySdkVersion = "0.1.0-alpha.15"
 
 let replayQueueDirectory = (FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
     ?? FileManager.default.temporaryDirectory).appendingPathComponent("cx-session-replay", isDirectory: true)

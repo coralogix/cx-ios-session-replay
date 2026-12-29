@@ -216,6 +216,7 @@ SessionReplay.install(config: SessionReplayConfig(customMappers: [GaugeMapper()]
 
 ## Known limitations
 
+- Sessions that RUM holds until an error are not recorded, even after the error.
 - The status bar is not recorded. The keyboard, the share sheet and the file picker appear as placeholders.
 - Gradients replay as one color, shadows are dropped, and rotated views replay upright.
 - Screen transitions are not animated.
